@@ -3519,5 +3519,20 @@
       "summary_source": "ai",
       "summary_attempts": 1
     }
+  },
+  "nomi-san/parsec-vdd": {
+    "Repository Name": "nomi-san/parsec-vdd",
+    "Repository URL": "https://github.com/nomi-san/parsec-vdd",
+    "Brief Introduction": "✨ Perfect virtual display for game streaming",
+    "Innovations": "Standalone Windows virtual display solution using Parsec VDD and IddCx API, supporting up to three displays at 4K/240Hz without physical monitors, independent of the Parsec app, with a WPF tray manager for configuration.",
+    "Basic Usage": "Install ParsecDisplay from Releases to add, remove, and configure virtual displays through a tray interface, or use the core API to control the driver during Parsec client-connection sessions.",
+    "Summary": "A standalone Windows utility that creates up to three high-refresh virtual displays via Parsec VDD and IddCx, managed through ParsecDisplay for streaming and headless use cases.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-02T21:15:50Z",
+      "description_hash": "4c81e7187b1bfa12",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
+    }
   }
 }

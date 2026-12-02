@@ -10,9 +10,9 @@
 <hr/>
 
 <p><b>Current account:</b> <a href="https://github.com/Nanxzi">Nanxzi</a></p>
-<p><b>Generated on:</b> 2026-12-01</p>
+<p><b>Generated on:</b> 2026-12-02</p>
 <p><b>AI Model:</b> OpenRouter (DeepSeek)</p>
-<p><b>Total repositories:</b> 207</p>
+<p><b>Total repositories:</b> 208</p>
 
 </div>
 
@@ -23,7 +23,7 @@
 - [Other](#other) (Total 15)
 - [JavaScript](#javascript) (Total 13)
 - [Jupyter Notebook](#jupyter-notebook) (Total 12)
-- [C#](#c) (Total 7)
+- [C#](#c) (Total 8)
 - [Shell](#shell) (Total 6)
 - [Go](#go) (Total 6)
 - [Rust](#rust) (Total 6)
@@ -49,7 +49,7 @@
 
 ### 📌 [public-apis/public-apis](https://github.com/public-apis/public-apis)
 
-**⭐ Stars:** 502,393 | **🍴 Forks:** 56,647 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 502,646 | **🍴 Forks:** 56,710 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A collective list of free APIs
 
@@ -63,7 +63,7 @@
 
 ### 📌 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-**⭐ Stars:** 267,461 | **🍴 Forks:** 60,852 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 267,779 | **🍴 Forks:** 60,986 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Hermes Agent is an adaptive agent designed to evolve alongside user needs, enhancing interaction and efficiency in various tasks.
 
@@ -77,7 +77,7 @@
 
 ### 📌 [anthropics/skills](https://github.com/anthropics/skills)
 
-**⭐ Stars:** 203,094 | **🍴 Forks:** 23,774 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 203,610 | **🍴 Forks:** 23,840 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** This repository contains various agent skills designed to enhance the capabilities of AI models, facilitating more sophisticated interactions and tasks.
 
@@ -91,7 +91,7 @@
 
 ### 📌 [microsoft/markitdown](https://github.com/microsoft/markitdown)
 
-**⭐ Stars:** 199,271 | **🍴 Forks:** 15,150 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 199,498 | **🍴 Forks:** 15,182 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Python tool for converting files and office documents to Markdown.
 
@@ -105,7 +105,7 @@
 
 ### 📌 [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
 
-**⭐ Stars:** 188,244 | **🍴 Forks:** 45,810 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 188,254 | **🍴 Forks:** 45,807 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
 
@@ -119,7 +119,7 @@
 
 ### 📌 [huggingface/transformers](https://github.com/huggingface/transformers)
 
-**⭐ Stars:** 169,474 | **🍴 Forks:** 35,360 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 169,541 | **🍴 Forks:** 35,381 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
 
@@ -133,7 +133,7 @@
 
 ### 📌 [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 
-**⭐ Stars:** 165,416 | **🍴 Forks:** 30,979 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 165,417 | **🍴 Forks:** 30,976 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Stable Diffusion web UI
 
@@ -147,7 +147,7 @@
 
 ### 📌 [langgenius/dify](https://github.com/langgenius/dify)
 
-**⭐ Stars:** 162,230 | **🍴 Forks:** 25,618 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 162,302 | **🍴 Forks:** 25,632 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
@@ -161,7 +161,7 @@
 
 ### 📌 [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
 
-**⭐ Stars:** 147,051 | **🍴 Forks:** 23,725 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 147,277 | **🍴 Forks:** 23,768 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
@@ -175,7 +175,7 @@
 
 ### 📌 [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
-**⭐ Stars:** 146,489 | **🍴 Forks:** 21,592 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 146,620 | **🍴 Forks:** 21,622 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
@@ -185,25 +185,11 @@
 
 ---
 
-<a id="nvbnthefuck"></a>
-
-### 📌 [nvbn/thefuck](https://github.com/nvbn/thefuck)
-
-**⭐ Stars:** 98,024 | **🍴 Forks:** 3,969 | **📅 Updated:** 2026-12-01
-
-**Brief Introduction:** Magnificent app which corrects your previous console command.
-
-- **Innovations:** thefuck corrects previous console commands via a customizable rule-based system, handling common typos in git, pip, npm, and other tools. It integrates through a `fuck` alias, suggests corrections before execution, works across bash, zsh, fish, and powershell, and allows users to extend or create custom rules, improving terminal productivity.
-- **Basic Usage:** `fuck` (corrects the previous console command)
-- **Summary:** thefuck improves terminal productivity by automatically correcting mistyped or incorrect previous console commands using a customizable, rule-based system that integrates across multiple shells.
-
----
-
 <a id="vllm-projectvllm"></a>
 
 ### 📌 [vllm-project/vllm](https://github.com/vllm-project/vllm)
 
-**⭐ Stars:** 97,965 | **🍴 Forks:** 25,552 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 98,054 | **🍴 Forks:** 25,625 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A high-throughput and memory-efficient inference and serving engine for LLMs
 
@@ -213,11 +199,25 @@
 
 ---
 
+<a id="nvbnthefuck"></a>
+
+### 📌 [nvbn/thefuck](https://github.com/nvbn/thefuck)
+
+**⭐ Stars:** 98,025 | **🍴 Forks:** 3,968 | **📅 Updated:** 2026-12-02
+
+**Brief Introduction:** Magnificent app which corrects your previous console command.
+
+- **Innovations:** thefuck corrects previous console commands via a customizable rule-based system, handling common typos in git, pip, npm, and other tools. It integrates through a `fuck` alias, suggests corrections before execution, works across bash, zsh, fish, and powershell, and allows users to extend or create custom rules, improving terminal productivity.
+- **Basic Usage:** `fuck` (corrects the previous console command)
+- **Summary:** thefuck improves terminal productivity by automatically correcting mistyped or incorrect previous console commands using a customizable, rule-based system that integrates across multiple shells.
+
+---
+
 <a id="666ghjmirofish"></a>
 
 ### 📌 [666ghj/MiroFish](https://github.com/666ghj/MiroFish)
 
-**⭐ Stars:** 87,266 | **🍴 Forks:** 13,219 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 87,401 | **🍴 Forks:** 13,240 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** MiroFish is a simple and universal swarm intelligence engine designed for predicting various outcomes using collective behavior models.
 
@@ -231,7 +231,7 @@
 
 ### 📌 [opendatalab/MinerU](https://github.com/opendatalab/MinerU)
 
-**⭐ Stars:** 84,594 | **🍴 Forks:** 6,984 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 84,654 | **🍴 Forks:** 6,986 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 
@@ -245,7 +245,7 @@
 
 ### 📌 [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
 
-**⭐ Stars:** 81,339 | **🍴 Forks:** 14,627 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 81,446 | **🍴 Forks:** 14,659 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Learn it. Build it. Ship it for others.
 
@@ -259,7 +259,7 @@
 
 ### 📌 [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
 
-**⭐ Stars:** 81,247 | **🍴 Forks:** 6,391 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 81,382 | **🍴 Forks:** 6,413 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
@@ -273,7 +273,7 @@
 
 ### 📌 [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
 
-**⭐ Stars:** 80,774 | **🍴 Forks:** 9,998 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 80,868 | **🍴 Forks:** 10,015 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A curated collection of exceptional Claude Skills, resources, and tools designed to enhance and customize Claude AI workflows.
 
@@ -287,7 +287,7 @@
 
 ### 📌 [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
 
-**⭐ Stars:** 74,164 | **🍴 Forks:** 9,836 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 74,763 | **🍴 Forks:** 9,910 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** This repository provides a framework to train a 26M-parameter GPT model from scratch in just two hours, making it accessible for experimentation and learning.
 
@@ -301,7 +301,7 @@
 
 ### 📌 [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler)
 
-**⭐ Stars:** 72,038 | **🍴 Forks:** 13,539 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 72,092 | **🍴 Forks:** 13,542 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 一个功能强大的**多平台自媒体数据采集工具**，支持小红书、抖音、快手、B站、微博、贴吧、知乎等主流平台的公开信息抓取。
 
@@ -315,7 +315,7 @@
 
 ### 📌 [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 
-**⭐ Stars:** 69,247 | **🍴 Forks:** 6,491 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 69,904 | **🍴 Forks:** 6,558 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 
@@ -329,7 +329,7 @@
 
 ### 📌 [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 
-**⭐ Stars:** 59,254 | **🍴 Forks:** 4,509 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 59,418 | **🍴 Forks:** 4,517 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Academic Research Skills for Claude Code: research → write → review → revise → finalize
 
@@ -343,7 +343,7 @@
 
 ### 📌 [Zie619/n8n-workflows](https://github.com/Zie619/n8n-workflows)
 
-**⭐ Stars:** 57,359 | **🍴 Forks:** 7,708 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 57,356 | **🍴 Forks:** 7,705 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** all of the workflows of n8n i could find (also from the site itself)
 
@@ -357,7 +357,7 @@
 
 ### 📌 [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
-**⭐ Stars:** 55,740 | **🍴 Forks:** 2,877 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 55,913 | **🍴 Forks:** 2,879 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A collection of skills for academic writing aligned with *Nature* journal standards and scientific figure creation.
 
@@ -371,7 +371,7 @@
 
 ### 📌 [roboflow/supervision](https://github.com/roboflow/supervision)
 
-**⭐ Stars:** 51,767 | **🍴 Forks:** 4,974 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 51,782 | **🍴 Forks:** 4,974 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** We write your reusable computer vision tools. 💜
 
@@ -385,7 +385,7 @@
 
 ### 📌 [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)
 
-**⭐ Stars:** 43,446 | **🍴 Forks:** 4,958 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 43,503 | **🍴 Forks:** 4,961 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
@@ -399,7 +399,7 @@
 
 ### 📌 [666ghj/BettaFish](https://github.com/666ghj/BettaFish)
 
-**⭐ Stars:** 42,818 | **🍴 Forks:** 7,642 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 42,830 | **🍴 Forks:** 7,641 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。
 
@@ -413,7 +413,7 @@
 
 ### 📌 [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 
-**⭐ Stars:** 40,920 | **🍴 Forks:** 7,316 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 40,944 | **🍴 Forks:** 7,321 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.
 
@@ -427,7 +427,7 @@
 
 ### 📌 [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate)
 
-**⭐ Stars:** 38,816 | **🍴 Forks:** 3,475 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 38,826 | **🍴 Forks:** 3,475 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** PDFMathTranslate offers a tool for translating PDF scientific papers while preserving their original formatting, utilizing various AI translation services.
 
@@ -441,7 +441,7 @@
 
 ### 📌 [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
 
-**⭐ Stars:** 35,146 | **🍴 Forks:** 3,008 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 35,276 | **🍴 Forks:** 3,023 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Stealth Chromium that passes every bot detection test.
 
@@ -455,7 +455,7 @@
 
 ### 📌 [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)
 
-**⭐ Stars:** 30,652 | **🍴 Forks:** 4,444 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 30,676 | **🍴 Forks:** 4,445 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine
 
@@ -469,7 +469,7 @@
 
 ### 📌 [subframe7536/maple-font](https://github.com/subframe7536/maple-font)
 
-**⭐ Stars:** 29,991 | **🍴 Forks:** 1,235 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 30,024 | **🍴 Forks:** 1,235 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项
 
@@ -483,7 +483,7 @@
 
 ### 📌 [hpcaitech/Open-Sora](https://github.com/hpcaitech/Open-Sora)
 
-**⭐ Stars:** 29,970 | **🍴 Forks:** 3,115 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 29,978 | **🍴 Forks:** 3,117 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Open-Sora: Democratizing Efficient Video Production for All
 
@@ -497,7 +497,7 @@
 
 ### 📌 [huggingface/lerobot](https://github.com/huggingface/lerobot)
 
-**⭐ Stars:** 29,193 | **🍴 Forks:** 6,179 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 29,212 | **🍴 Forks:** 6,188 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning
 
@@ -511,7 +511,7 @@
 
 ### 📌 [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek)
 
-**⭐ Stars:** 27,724 | **🍴 Forks:** 3,115 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 27,726 | **🍴 Forks:** 3,117 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.
 
@@ -525,7 +525,7 @@
 
 ### 📌 [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui)
 
-**⭐ Stars:** 27,476 | **🍴 Forks:** 2,123 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 27,481 | **🍴 Forks:** 2,128 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Ultimate Vocal Remover GUI (UVR) is a user-friendly graphical interface for a powerful vocal removal tool. It leverages advanced deep neural networks to accurately separate vocals, instrumentals, and other components from audio tracks, making high-quality audio source separation accessible to everyone.
 
@@ -539,7 +539,7 @@
 
 ### 📌 [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)
 
-**⭐ Stars:** 23,240 | **🍴 Forks:** 3,238 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 23,248 | **🍴 Forks:** 3,239 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。
 
@@ -553,7 +553,7 @@
 
 ### 📌 [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor)
 
-**⭐ Stars:** 21,403 | **🍴 Forks:** 3,423 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 21,442 | **🍴 Forks:** 3,427 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A multi-task real-time/timed monitoring and intelligent analysis system for Xianyu, built on Playwright and AI, featuring a comprehensive backend management UI.
 
@@ -563,25 +563,11 @@
 
 ---
 
-<a id="mikfgallery-dl"></a>
-
-### 📌 [mikf/gallery-dl](https://github.com/mikf/gallery-dl)
-
-**⭐ Stars:** 20,714 | **🍴 Forks:** 1,544 | **📅 Updated:** 2026-12-01
-
-**Brief Introduction:** Command-line program to download image galleries and collections from several image hosting sites
-
-- **Innovations:** Supports 800+ sites with a modular extractor architecture; handles authentication, metadata (JSON), and archive formats (CBZ/PDF); offers flexible filtering, naming templates, and post-processor hooks for automated workflows.
-- **Basic Usage:** `gallery-dl "https://example.com/gallery/url"`
-- **Summary:** A versatile, extensible command-line downloader that automates bulk retrieval of images and metadata from hundreds of supported hosting platforms with powerful customization options.
-
----
-
 <a id="zhouxiaokaautoclip"></a>
 
 ### 📌 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
-**⭐ Stars:** 20,027 | **🍴 Forks:** 2,854 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 20,923 | **🍴 Forks:** 2,930 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具
 
@@ -591,11 +577,25 @@
 
 ---
 
+<a id="mikfgallery-dl"></a>
+
+### 📌 [mikf/gallery-dl](https://github.com/mikf/gallery-dl)
+
+**⭐ Stars:** 20,730 | **🍴 Forks:** 1,545 | **📅 Updated:** 2026-12-02
+
+**Brief Introduction:** Command-line program to download image galleries and collections from several image hosting sites
+
+- **Innovations:** Supports 800+ sites with a modular extractor architecture; handles authentication, metadata (JSON), and archive formats (CBZ/PDF); offers flexible filtering, naming templates, and post-processor hooks for automated workflows.
+- **Basic Usage:** `gallery-dl "https://example.com/gallery/url"`
+- **Summary:** A versatile, extensible command-line downloader that automates bulk retrieval of images and metadata from hundreds of supported hosting platforms with powerful customization options.
+
+---
+
 <a id="jianchang512pyvideotrans"></a>
 
 ### 📌 [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans)
 
-**⭐ Stars:** 19,913 | **🍴 Forks:** 2,489 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 19,933 | **🍴 Forks:** 2,492 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Translate the video from one language to another and embed dubbing & subtitles.
 
@@ -609,7 +609,7 @@
 
 ### 📌 [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
-**⭐ Stars:** 19,315 | **🍴 Forks:** 1,736 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 19,331 | **🍴 Forks:** 1,738 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Moonshot, openclaw / hermes agent, deerflow
 
@@ -623,7 +623,7 @@
 
 ### 📌 [bobeff/open-source-games](https://github.com/bobeff/open-source-games)
 
-**⭐ Stars:** 18,828 | **🍴 Forks:** 1,861 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 18,856 | **🍴 Forks:** 1,869 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A list of open source games.
 
@@ -637,7 +637,7 @@
 
 ### 📌 [xming521/WeClone](https://github.com/xming521/WeClone)
 
-**⭐ Stars:** 18,446 | **🍴 Forks:** 1,554 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 18,450 | **🍴 Forks:** 1,555 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🚀 One-stop solution for creating your AI twin from chat history 💡 Fine-tune LLMs with your chat logs to capture your unique style, then bind to a chatbot to bring your digital self to life.
 
@@ -651,7 +651,7 @@
 
 ### 📌 [lllyasviel/FramePack](https://github.com/lllyasviel/FramePack)
 
-**⭐ Stars:** 17,410 | **🍴 Forks:** 1,754 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 17,414 | **🍴 Forks:** 1,755 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Lets make video diffusion practical!
 
@@ -665,7 +665,7 @@
 
 ### 📌 [aws/aws-cli](https://github.com/aws/aws-cli)
 
-**⭐ Stars:** 17,391 | **🍴 Forks:** 4,785 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 17,394 | **🍴 Forks:** 4,791 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Universal Command Line Interface for Amazon Web Services
 
@@ -679,7 +679,7 @@
 
 ### 📌 [Anionex/banana-slides](https://github.com/Anionex/banana-slides)
 
-**⭐ Stars:** 16,115 | **🍴 Forks:** 1,800 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 16,123 | **🍴 Forks:** 1,800 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An AI-native slide generator based on the nano banana pro🍌, designed to create dynamic "Vibe PPT" presentations effortlessly.
 
@@ -693,7 +693,7 @@
 
 ### 📌 [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)
 
-**⭐ Stars:** 15,025 | **🍴 Forks:** 1,733 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 15,041 | **🍴 Forks:** 1,733 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** AutoResearchClaw enables fully autonomous and self-evolving research processes, transforming ideas into academic papers through an interactive chat interface.
 
@@ -707,7 +707,7 @@
 
 ### 📌 [guofei9987/blind_watermark](https://github.com/guofei9987/blind_watermark)
 
-**⭐ Stars:** 14,889 | **🍴 Forks:** 1,450 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 14,891 | **🍴 Forks:** 1,450 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Blind&Invisible Watermark ，图片盲水印，提取水印无须原图！
 
@@ -727,7 +727,7 @@ print(wm_extracted)
 
 ### 📌 [EvanLi/Github-Ranking](https://github.com/EvanLi/Github-Ranking)
 
-**⭐ Stars:** 13,228 | **🍴 Forks:** 759 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 13,239 | **🍴 Forks:** 758 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** :star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. | Github仓库排名，每日自动更新
 
@@ -741,7 +741,7 @@ print(wm_extracted)
 
 ### 📌 [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp)
 
-**⭐ Stars:** 12,032 | **🍴 Forks:** 968 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 12,032 | **🍴 Forks:** 968 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!
 
@@ -755,7 +755,7 @@ print(wm_extracted)
 
 ### 📌 [jingyaogong/minimind-v](https://github.com/jingyaogong/minimind-v)
 
-**⭐ Stars:** 8,930 | **🍴 Forks:** 1,007 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 8,935 | **🍴 Forks:** 1,009 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A visual language model (VLM) that allows users to train a 67M-parameter model from scratch in just one hour.
 
@@ -769,7 +769,7 @@ print(wm_extracted)
 
 ### 📌 [happycola233/tchMaterial-parser](https://github.com/happycola233/tchMaterial-parser)
 
-**⭐ Stars:** 8,010 | **🍴 Forks:** 1,025 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 8,015 | **🍴 Forks:** 1,025 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 国家中小学智慧教育平台 电子课本下载工具，帮助您从智慧教育平台中获取电子课本的 PDF 文件网址并进行下载，让您更方便地获取课本内容。
 
@@ -783,7 +783,7 @@ print(wm_extracted)
 
 ### 📌 [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects)
 
-**⭐ Stars:** 7,782 | **🍴 Forks:** 926 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 7,789 | **🍴 Forks:** 929 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** SAM 3D Objects
 
@@ -797,7 +797,7 @@ print(wm_extracted)
 
 ### 📌 [arcee-ai/mergekit](https://github.com/arcee-ai/mergekit)
 
-**⭐ Stars:** 7,499 | **🍴 Forks:** 815 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 7,500 | **🍴 Forks:** 816 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Tools for merging pretrained large language models.
 
@@ -811,7 +811,7 @@ print(wm_extracted)
 
 ### 📌 [YILING0013/AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator)
 
-**⭐ Stars:** 6,577 | **🍴 Forks:** 1,140 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 6,583 | **🍴 Forks:** 1,140 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 使用ai生成多章节的长篇小说，自动衔接上下文、伏笔
 
@@ -825,7 +825,7 @@ print(wm_extracted)
 
 ### 📌 [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory)
 
-**⭐ Stars:** 5,960 | **🍴 Forks:** 808 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 5,960 | **🍴 Forks:** 808 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Agent Laboratory is an end-to-end autonomous research workflow meant to assist you as the human researcher toward implementing your research ideas
 
@@ -839,7 +839,7 @@ print(wm_extracted)
 
 ### 📌 [HisMax/RedInk](https://github.com/HisMax/RedInk)
 
-**⭐ Stars:** 5,752 | **🍴 Forks:** 1,057 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 5,761 | **🍴 Forks:** 1,058 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images."
 
@@ -853,7 +853,7 @@ print(wm_extracted)
 
 ### 📌 [nunchux-ai/nunchaku](https://github.com/nunchux-ai/nunchaku)
 
-**⭐ Stars:** 3,970 | **🍴 Forks:** 290 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,971 | **🍴 Forks:** 290 | **📅 Updated:** 2026-12-01
 
 **Brief Introduction:** [ICLR2025 Spotlight] SVDQuant: Absorbing Outliers by Low-Rank Components for 4-Bit Diffusion Models
 
@@ -867,7 +867,7 @@ print(wm_extracted)
 
 ### 📌 [HKUDS/Paper2Slides](https://github.com/HKUDS/Paper2Slides)
 
-**⭐ Stars:** 3,869 | **🍴 Forks:** 478 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,868 | **🍴 Forks:** 478 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Paper2Slides is an innovative tool designed to transform academic papers into presentation slides automatically. It streamlines the process of creating presentations, saving researchers and students significant time and effort by automating content extraction and slide generation.
 
@@ -881,7 +881,7 @@ print(wm_extracted)
 
 ### 📌 [facebookresearch/sam-3d-body](https://github.com/facebookresearch/sam-3d-body)
 
-**⭐ Stars:** 3,784 | **🍴 Forks:** 448 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,788 | **🍴 Forks:** 449 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** The repository provides code for running inference with the SAM 3D Body Model (3DB), links for downloading the trained model checkpoints and datasets, and example notebooks that show how to use the model.
 
@@ -895,7 +895,7 @@ print(wm_extracted)
 
 ### 📌 [EverMind-AI/MSA](https://github.com/EverMind-AI/MSA)
 
-**⭐ Stars:** 3,521 | **🍴 Forks:** 229 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,522 | **🍴 Forks:** 229 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Memory Sparse Attention is a scalable framework designed for efficient training of latent memory, capable of handling contexts up to 100 million tokens.
 
@@ -909,7 +909,7 @@ print(wm_extracted)
 
 ### 📌 [Peterande/D-FINE](https://github.com/Peterande/D-FINE)
 
-**⭐ Stars:** 3,438 | **🍴 Forks:** 339 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,439 | **🍴 Forks:** 339 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** D-FINE: Redefine Regression Task of DETRs as Fine-grained Distribution Refinement  [ICLR 2025 Spotlight]
 
@@ -923,7 +923,7 @@ print(wm_extracted)
 
 ### 📌 [robert-mcdermott/ai-knowledge-graph](https://github.com/robert-mcdermott/ai-knowledge-graph)
 
-**⭐ Stars:** 3,145 | **🍴 Forks:** 421 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 3,144 | **🍴 Forks:** 421 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** AI Powered Knowledge Graph Generator
 
@@ -1005,7 +1005,7 @@ print(wm_extracted)
 
 ### 📌 [Rimagination/scansci-pdf](https://github.com/Rimagination/scansci-pdf)
 
-**⭐ Stars:** 1,278 | **🍴 Forks:** 113 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 1,278 | **🍴 Forks:** 114 | **📅 Updated:** 2026-12-01
 
 **Brief Introduction:** No description available
 
@@ -1019,7 +1019,7 @@ print(wm_extracted)
 
 ### 📌 [bilibili/Index-1.9B](https://github.com/bilibili/Index-1.9B)
 
-**⭐ Stars:** 1,036 | **🍴 Forks:** 54 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 1,037 | **🍴 Forks:** 54 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A lightweight multilingual LLM
 
@@ -1217,7 +1217,7 @@ print(wm_extracted)
 
 ### 📌 [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
-**⭐ Stars:** 395,503 | **🍴 Forks:** 83,048 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 395,579 | **🍴 Forks:** 83,067 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** OpenClaw is a personal AI assistant designed to work across any operating system and platform, providing a versatile and user-friendly experience.
 
@@ -1231,7 +1231,7 @@ print(wm_extracted)
 
 ### 📌 [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)
 
-**⭐ Stars:** 373,143 | **🍴 Forks:** 45,533 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 373,220 | **🍴 Forks:** 45,597 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 
@@ -1245,7 +1245,7 @@ print(wm_extracted)
 
 ### 📌 [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
-**⭐ Stars:** 230,418 | **🍴 Forks:** 31,439 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 230,671 | **🍴 Forks:** 31,506 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An open-source coding agent designed to assist developers in writing and managing code efficiently.
 
@@ -1259,7 +1259,7 @@ print(wm_extracted)
 
 ### 📌 [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-**⭐ Stars:** 214,251 | **🍴 Forks:** 11,407 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 215,288 | **🍴 Forks:** 11,480 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** The context API to search, scrape, and interact with the web at scale. 🔥
 
@@ -1273,7 +1273,7 @@ print(wm_extracted)
 
 ### 📌 [n8n-io/n8n](https://github.com/n8n-io/n8n)
 
-**⭐ Stars:** 212,735 | **🍴 Forks:** 61,719 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 212,877 | **🍴 Forks:** 61,735 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
@@ -1287,7 +1287,7 @@ print(wm_extracted)
 
 ### 📌 [anthropics/claude-code](https://github.com/anthropics/claude-code)
 
-**⭐ Stars:** 157,746 | **🍴 Forks:** 25,132 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 157,895 | **🍴 Forks:** 25,144 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 
@@ -1301,7 +1301,7 @@ print(wm_extracted)
 
 ### 📌 [iptv-org/iptv](https://github.com/iptv-org/iptv)
 
-**⭐ Stars:** 145,020 | **🍴 Forks:** 8,666 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 145,445 | **🍴 Forks:** 8,688 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Collection of publicly available IPTV (Internet Protocol television) channels from all over the world
 
@@ -1315,7 +1315,7 @@ print(wm_extracted)
 
 ### 📌 [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
 
-**⭐ Stars:** 109,491 | **🍴 Forks:** 15,056 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 109,527 | **🍴 Forks:** 15,068 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An open-source AI agent that brings the power of Gemini directly into your terminal.
 
@@ -1329,7 +1329,7 @@ print(wm_extracted)
 
 ### 📌 [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)
 
-**⭐ Stars:** 99,716 | **🍴 Forks:** 9,985 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 99,765 | **🍴 Forks:** 9,995 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** The open-source CapCut alternative
 
@@ -1343,7 +1343,7 @@ print(wm_extracted)
 
 ### 📌 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-**⭐ Stars:** 93,906 | **🍴 Forks:** 8,794 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 94,714 | **🍴 Forks:** 8,892 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Hyperframes is a tool designed for creating HTML content that can be rendered as videos, specifically tailored for agents.
 
@@ -1357,7 +1357,7 @@ print(wm_extracted)
 
 ### 📌 [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
 
-**⭐ Stars:** 79,338 | **🍴 Forks:** 5,306 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 79,431 | **🍴 Forks:** 5,311 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 
@@ -1371,7 +1371,7 @@ print(wm_extracted)
 
 ### 📌 [cline/cline](https://github.com/cline/cline)
 
-**⭐ Stars:** 72,029 | **🍴 Forks:** 7,999 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 72,037 | **🍴 Forks:** 8,011 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 
@@ -1385,7 +1385,7 @@ print(wm_extracted)
 
 ### 📌 [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar)
 
-**⭐ Stars:** 64,009 | **🍴 Forks:** 24,938 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 64,048 | **🍴 Forks:** 24,944 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, and smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 +  RSS 订阅，支持关键词精准筛选。AI 智能筛选新闻 + AI 翻译 +  AI 分析简报直推手机，也支持接入 MCP 架构，赋能 AI 自然语言对话分析、情感洞察与趋势预测等。支持 Docker ，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送。
 
@@ -1399,7 +1399,7 @@ print(wm_extracted)
 
 ### 📌 [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
 
-**⭐ Stars:** 54,034 | **🍴 Forks:** 5,306 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 54,066 | **🍴 Forks:** 5,312 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Cherry Studio is an AI productivity platform that integrates smart chat, autonomous agents, and over 300 assistants, offering unified access to cutting-edge large language models (LLMs).
 
@@ -1413,7 +1413,7 @@ print(wm_extracted)
 
 ### 📌 [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)
 
-**⭐ Stars:** 42,931 | **🍴 Forks:** 4,819 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 43,025 | **🍴 Forks:** 4,829 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An AI prompt optimizer for writing better prompts and getting better AI results.
 
@@ -1429,7 +1429,7 @@ print(wm_extracted)
 
 ### 📌 [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook)
 
-**⭐ Stars:** 42,386 | **🍴 Forks:** 4,870 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 42,421 | **🍴 Forks:** 4,875 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An Open Source implementation of Notebook LM with more flexibility and features
 
@@ -1443,7 +1443,7 @@ print(wm_extracted)
 
 ### 📌 [umami-software/umami](https://github.com/umami-software/umami)
 
-**⭐ Stars:** 40,507 | **🍴 Forks:** 8,718 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 40,540 | **🍴 Forks:** 8,731 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Umami is a privacy-first analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place — no cookies, no surveillance, self-hosted or in the cloud.
 
@@ -1457,7 +1457,7 @@ print(wm_extracted)
 
 ### 📌 [RSSNext/Folo](https://github.com/RSSNext/Folo)
 
-**⭐ Stars:** 39,400 | **🍴 Forks:** 2,165 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 39,410 | **🍴 Forks:** 2,164 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🧡 Folo is the AI RSS Reader
 
@@ -1471,7 +1471,7 @@ print(wm_extracted)
 
 ### 📌 [teableio/teable](https://github.com/teableio/teable)
 
-**⭐ Stars:** 22,043 | **🍴 Forks:** 1,368 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 22,048 | **🍴 Forks:** 1,368 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** ✨ AI Spreadsheet for Business
 
@@ -1485,7 +1485,7 @@ print(wm_extracted)
 
 ### 📌 [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)
 
-**⭐ Stars:** 19,188 | **🍴 Forks:** 1,462 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 19,197 | **🍴 Forks:** 1,464 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Free, simple, fast interactive diagrams for any GitHub repository
 
@@ -1499,7 +1499,7 @@ print(wm_extracted)
 
 ### 📌 [Narcooo/inkos](https://github.com/Narcooo/inkos)
 
-**⭐ Stars:** 11,540 | **🍴 Forks:** 2,067 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 11,562 | **🍴 Forks:** 2,073 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An autonomous novel writing CLI agent that utilizes AI to write, audit, and revise novels, incorporating human review checkpoints.
 
@@ -1513,7 +1513,7 @@ print(wm_extracted)
 
 ### 📌 [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool)
 
-**⭐ Stars:** 8,721 | **🍴 Forks:** 772 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 8,724 | **🍴 Forks:** 772 | **📅 Updated:** 2026-12-01
 
 **Brief Introduction:** 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database.
 
@@ -1527,7 +1527,7 @@ print(wm_extracted)
 
 ### 📌 [antvis/Infographic](https://github.com/antvis/Infographic)
 
-**⭐ Stars:** 7,206 | **🍴 Forks:** 574 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 7,207 | **🍴 Forks:** 574 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An Infographic Generation and Rendering Framework that utilizes AI to transform textual information into engaging visual representations.
 
@@ -1541,7 +1541,7 @@ print(wm_extracted)
 
 ### 📌 [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)
 
-**⭐ Stars:** 6,452 | **🍴 Forks:** 147 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 6,465 | **🍴 Forks:** 147 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 一款跳过小电视视频中恰饭片段的浏览器插件，移植自 SponsorBlock。A browser extension to skip sponsored segments in videos, ported from the SponsorBlock
 
@@ -1569,7 +1569,7 @@ print(wm_extracted)
 
 ### 📌 [027xiguapi/code-box](https://github.com/027xiguapi/code-box)
 
-**⭐ Stars:** 4,173 | **🍴 Forks:** 291 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 4,174 | **🍴 Forks:** 291 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 本插件可以用于CSDN/知乎/脚本之家/博客园/博客园/51CTO博客/php中文网/掘金/微信等网站,一键下载文章html或markdown文件;实现无需登录一键复制代码;支持选中代码;或者代码右上角按钮的一键复制;解除关注博主即可阅读全文提示;去除登录弹窗;去除跳转APP弹窗.
 
@@ -1583,7 +1583,7 @@ print(wm_extracted)
 
 ### 📌 [imsyy/DailyHotApi](https://github.com/imsyy/DailyHotApi)
 
-**⭐ Stars:** 4,114 | **🍴 Forks:** 1,337 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 4,114 | **🍴 Forks:** 1,337 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🔥 今日热榜 API，一个聚合热门数据的 API 接口，支持 RSS 模式 及 Vercel 部署 | 前端页面：https://github.com/imsyy/DailyHot
 
@@ -1597,7 +1597,7 @@ print(wm_extracted)
 
 ### 📌 [ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant)
 
-**⭐ Stars:** 3,594 | **🍴 Forks:** 677 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,603 | **🍴 Forks:** 679 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An AI-native open-source system designed for long-form novel writing, facilitating the journey from a single idea to a complete novel through structured planning and agent-driven workflows.
 
@@ -1625,7 +1625,7 @@ print(wm_extracted)
 
 ### 📌 [xyTom/snippai](https://github.com/xyTom/snippai)
 
-**⭐ Stars:** 1,960 | **🍴 Forks:** 135 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 1,965 | **🍴 Forks:** 135 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Snip Anything Solve Everything
 
@@ -1687,7 +1687,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
 
-**⭐ Stars:** 237,740 | **🍴 Forks:** 23,609 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 238,053 | **🍴 Forks:** 23,634 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
@@ -1701,7 +1701,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [ruanyf/weekly](https://github.com/ruanyf/weekly)
 
-**⭐ Stars:** 109,078 | **🍴 Forks:** 4,602 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 109,149 | **🍴 Forks:** 4,602 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 科技爱好者周刊，每周五发布
 
@@ -1715,7 +1715,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 
-**⭐ Stars:** 98,699 | **🍴 Forks:** 21,346 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 98,742 | **🍴 Forks:** 21,472 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A collection of MCP servers.
 
@@ -1729,7 +1729,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [TapXWorld/ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook)
 
-**⭐ Stars:** 85,376 | **🍴 Forks:** 19,428 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 85,442 | **🍴 Forks:** 19,439 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 所有小初高、大学PDF教材。
 
@@ -1743,7 +1743,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)
 
-**⭐ Stars:** 62,419 | **🍴 Forks:** 5,656 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 62,459 | **🍴 Forks:** 5,665 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 
@@ -1757,7 +1757,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
 
-**⭐ Stars:** 54,065 | **🍴 Forks:** 5,080 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 54,087 | **🍴 Forks:** 5,080 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A curated collection of over 5,400 OpenClaw skills, meticulously filtered and categorized from the official OpenClaw Skills Registry.
 
@@ -1771,7 +1771,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)
 
-**⭐ Stars:** 53,906 | **🍴 Forks:** 11,243 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 53,924 | **🍴 Forks:** 11,248 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐
 
@@ -1785,7 +1785,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [lukasmasuch/best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python)
 
-**⭐ Stars:** 23,886 | **🍴 Forks:** 3,151 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 23,888 | **🍴 Forks:** 3,151 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.
 
@@ -1799,7 +1799,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [AiHubCN/Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM)
 
-**⭐ Stars:** 22,787 | **🍴 Forks:** 2,144 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 22,792 | **🍴 Forks:** 2,142 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。
 
@@ -1813,7 +1813,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization)
 
-**⭐ Stars:** 21,937 | **🍴 Forks:** 1,512 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 21,938 | **🍴 Forks:** 1,512 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 健康学习到150岁 - 人体系统调优不完全指南
 
@@ -1827,7 +1827,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [svcvit/Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
-**⭐ Stars:** 10,808 | **🍴 Forks:** 1,090 | **📅 Updated:** 2026-11-29
+**⭐ Stars:** 10,806 | **🍴 Forks:** 1,091 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 分享一些好用的 Dify DSL 工作流程，自用、学习两相宜。 Sharing some Dify workflows.
 
@@ -1841,7 +1841,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [datawhalechina/so-large-lm](https://github.com/datawhalechina/so-large-lm)
 
-**⭐ Stars:** 7,800 | **🍴 Forks:** 648 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 7,801 | **🍴 Forks:** 648 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 大模型基础: 一文了解大模型基础知识
 
@@ -1855,7 +1855,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [btjawa/BiliTools](https://github.com/btjawa/BiliTools)
 
-**⭐ Stars:** 4,968 | **🍴 Forks:** 369 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 4,965 | **🍴 Forks:** 369 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 本项目已停止维护。
 
@@ -1869,7 +1869,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [holyshell/AppsForMac](https://github.com/holyshell/AppsForMac)
 
-**⭐ Stars:** 169 | **🍴 Forks:** 19 | **📅 Updated:** 2026-10-12
+**⭐ Stars:** 169 | **🍴 Forks:** 20 | **📅 Updated:** 2026-10-12
 
 **Brief Introduction:** Some awesome software for macOS
 
@@ -1899,7 +1899,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [mrdoob/three.js](https://github.com/mrdoob/three.js)
 
-**⭐ Stars:** 119,977 | **🍴 Forks:** 37,118 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 120,084 | **🍴 Forks:** 37,127 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A popular open-source JavaScript library designed to create 3D graphics in the browser using WebGL technology.
 
@@ -1913,7 +1913,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift)
 
-**⭐ Stars:** 41,998 | **🍴 Forks:** 3,006 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 42,147 | **🍴 Forks:** 3,015 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A JavaScript-based tool for obtaining direct download links from various cloud storage services, including Baidu Cloud and Aliyun Drive.
 
@@ -1927,7 +1927,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [decolua/9router](https://github.com/decolua/9router)
 
-**⭐ Stars:** 33,054 | **🍴 Forks:** 6,480 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 33,095 | **🍴 Forks:** 6,489 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
 
@@ -1941,7 +1941,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [playcanvas/engine](https://github.com/playcanvas/engine)
 
-**⭐ Stars:** 17,412 | **🍴 Forks:** 2,080 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 17,418 | **🍴 Forks:** 2,080 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Powerful web graphics runtime built on WebGL, WebGPU, WebXR and glTF
 
@@ -1951,25 +1951,11 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ---
 
-<a id="xanderfrangostwinkle-tray"></a>
-
-### 📌 [xanderfrangos/twinkle-tray](https://github.com/xanderfrangos/twinkle-tray)
-
-**⭐ Stars:** 9,455 | **🍴 Forks:** 366 | **📅 Updated:** 2026-12-01
-
-**Brief Introduction:** Easily manage the brightness of your monitors in Windows from the system tray
-
-- **Innovations:** System tray brightness control for external monitors with automatic time-of-day adjustment, hotkey binding, DDC/CI contrast control, and cross-monitor normalization for consistent display output.
-- **Basic Usage:** Download from twinkletray.com or install via `winget install xanderfrangos.twinkletray`, then use the system tray icon to adjust brightness sliders for each connected monitor.
-- **Summary:** A Windows system tray application that provides comprehensive brightness control for external monitors with automatic scheduling and hotkey support.
-
----
-
 <a id="kaomeistickman-video-director"></a>
 
 ### 📌 [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 
-**⭐ Stars:** 9,421 | **🍴 Forks:** 1,597 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 9,617 | **🍴 Forks:** 1,628 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Turn copy into rich one-minute Gemini Omni Flash stickman video prompt packages.
 
@@ -1979,11 +1965,25 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ---
 
+<a id="xanderfrangostwinkle-tray"></a>
+
+### 📌 [xanderfrangos/twinkle-tray](https://github.com/xanderfrangos/twinkle-tray)
+
+**⭐ Stars:** 9,473 | **🍴 Forks:** 367 | **📅 Updated:** 2026-12-02
+
+**Brief Introduction:** Easily manage the brightness of your monitors in Windows from the system tray
+
+- **Innovations:** System tray brightness control for external monitors with automatic time-of-day adjustment, hotkey binding, DDC/CI contrast control, and cross-monitor normalization for consistent display output.
+- **Basic Usage:** Download from twinkletray.com or install via `winget install xanderfrangos.twinkletray`, then use the system tray icon to adjust brightness sliders for each connected monitor.
+- **Summary:** A Windows system tray application that provides comprehensive brightness control for external monitors with automatic scheduling and hotkey support.
+
+---
+
 <a id="poloclubtransformer-explainer"></a>
 
 ### 📌 [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer)
 
-**⭐ Stars:** 9,243 | **🍴 Forks:** 1,101 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 9,250 | **🍴 Forks:** 1,102 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
 
@@ -1997,7 +1997,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [wordshub/free-font](https://github.com/wordshub/free-font)
 
-**⭐ Stars:** 6,545 | **🍴 Forks:** 452 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 6,547 | **🍴 Forks:** 453 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 大概是2020年最全的免费可商用字体，这里收录的商免字体都能找到明确的授权出处，可以放心使用，持续更新中...
 
@@ -2025,7 +2025,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [fogsightai/fogsight](https://github.com/fogsightai/fogsight)
 
-**⭐ Stars:** 2,565 | **🍴 Forks:** 385 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 2,565 | **🍴 Forks:** 384 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Fogsight is an AI agent and animation engine powered by Large Language Models.
 
@@ -2083,7 +2083,7 @@ biligpt summarize https://www.bilibili.com/video/BV1234567890
 
 ### 📌 [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
 
-**⭐ Stars:** 124,662 | **🍴 Forks:** 67,333 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 124,732 | **🍴 Forks:** 67,391 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 21 Lessons, Get Started Building with Generative AI
 
@@ -2102,7 +2102,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)
 
-**⭐ Stars:** 71,462 | **🍴 Forks:** 13,940 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 71,518 | **🍴 Forks:** 13,963 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 12 Weeks, 24 Lessons, AI for All!
 
@@ -2116,7 +2116,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Lordog/dive-into-llms](https://github.com/Lordog/dive-into-llms)
 
-**⭐ Stars:** 61,780 | **🍴 Forks:** 7,449 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 61,832 | **🍴 Forks:** 7,455 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A practical programming tutorial series focused on large language models (LLMs), designed to help users understand and implement LLMs effectively.
 
@@ -2130,7 +2130,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub)
 
-**⭐ Stars:** 42,206 | **🍴 Forks:** 6,741 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 42,224 | **🍴 Forks:** 6,744 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
@@ -2144,7 +2144,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)
 
-**⭐ Stars:** 20,282 | **🍴 Forks:** 1,911 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 20,291 | **🍴 Forks:** 1,913 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
 
@@ -2158,7 +2158,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [roboflow/notebooks](https://github.com/roboflow/notebooks)
 
-**⭐ Stars:** 9,757 | **🍴 Forks:** 1,504 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 9,760 | **🍴 Forks:** 1,505 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL.
 
@@ -2186,7 +2186,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [datawhalechina/every-embodied](https://github.com/datawhalechina/every-embodied)
 
-**⭐ Stars:** 4,627 | **🍴 Forks:** 447 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 4,634 | **🍴 Forks:** 447 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A project designed for beginners to build their own embodied intelligent robots from scratch using Python, focusing on various models like VLA, OpenVLA, SmolVLA, and Pi0.
 
@@ -2252,13 +2252,13 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ---
 
-## 💜 C#(Total 7)
+## 💜 C#(Total 8)
 
 <a id="flow-launcherflowlauncher"></a>
 
 ### 📌 [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
 
-**⭐ Stars:** 16,142 | **🍴 Forks:** 696 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 16,150 | **🍴 Forks:** 699 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Flow Launcher is a free, open-source quick launcher for Windows, designed to boost productivity. It enables rapid file searching, application launching, and system command execution, extensible through a vibrant ecosystem of community-made plugins.
 
@@ -2272,7 +2272,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [ZyperWave/ZyperWinOptimize](https://github.com/ZyperWave/ZyperWinOptimize)
 
-**⭐ Stars:** 8,566 | **🍴 Forks:** 486 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 8,568 | **🍴 Forks:** 485 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** ZyperWin++是一个轻便的Windows优化工具，适用于Win7-Win11最新版的优化，包括性能优化、服务项优化、垃圾清理等操作，还支持系统激活和Office快速安装。
 
@@ -2286,7 +2286,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)
 
-**⭐ Stars:** 7,045 | **🍴 Forks:** 361 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 7,054 | **🍴 Forks:** 362 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** LiteMonitor is a lightweight, highly customizable hardware performance monitor for Windows desktop and taskbar. It tracks CPU, GPU, RAM, disk, network, FPS, and supports plugins, plus memory optimization.
 
@@ -2300,7 +2300,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [randyrants/sharpkeys](https://github.com/randyrants/sharpkeys)
 
-**⭐ Stars:** 7,001 | **🍴 Forks:** 438 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 7,000 | **🍴 Forks:** 438 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** SharpKeys is a utility that manages a Registry key that allows Windows to remap one key to any other key.
 
@@ -2314,13 +2314,27 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere)
 
-**⭐ Stars:** 6,386 | **🍴 Forks:** 396 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 6,388 | **🍴 Forks:** 397 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** On-screen aware AI assistant for your desktop. Uses current app context, multiple LLMs, and MCP tools to help you act across apps.
 
 - **Innovations:** Features on-screen context awareness that reads current app content, supports multiple LLM backends, and integrates MCP (Model Context Protocol) tools for cross-application actions, enabling seamless AI assistance that understands and interacts with your active workflow.
 - **Basic Usage:** Install the desktop application, then invoke the assistant via a global hotkey or keyboard shortcut while using any app. It automatically captures on-screen context, allows you to select an LLM, and assists with tasks like text selection actions, translation, or workflow automation across applications.
 - **Summary:** A context-aware desktop AI assistant that reads your active screen content, supports multiple LLMs and MCP tools to help users take actions seamlessly across different applications.
+
+---
+
+<a id="nomi-sanparsec-vdd"></a>
+
+### 📌 [nomi-san/parsec-vdd](https://github.com/nomi-san/parsec-vdd)
+
+**⭐ Stars:** 5,787 | **🍴 Forks:** 323 | **📅 Updated:** 2026-12-02
+
+**Brief Introduction:** ✨ Perfect virtual display for game streaming
+
+- **Innovations:** Standalone Windows virtual display solution using Parsec VDD and IddCx API, supporting up to three displays at 4K/240Hz without physical monitors, independent of the Parsec app, with a WPF tray manager for configuration.
+- **Basic Usage:** Install ParsecDisplay from Releases to add, remove, and configure virtual displays through a tray interface, or use the core API to control the driver during Parsec client-connection sessions.
+- **Summary:** A standalone Windows utility that creates up to three high-refresh virtual displays via Parsec VDD and IddCx, managed through ParsecDisplay for streaming and headless use cases.
 
 ---
 
@@ -2342,7 +2356,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [nicocart/snug-win](https://github.com/nicocart/snug-win)
 
-**⭐ Stars:** 151 | **🍴 Forks:** 13 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 160 | **🍴 Forks:** 13 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A native‑grade iPhone workspace for controlling Windows via UU Remote, featuring a vertical screen, adaptive windows, scalable text, and iOS‑style touch interactions.
 
@@ -2358,7 +2372,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [mattpocock/skills](https://github.com/mattpocock/skills)
 
-**⭐ Stars:** 336,936 | **🍴 Forks:** 28,393 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 337,836 | **🍴 Forks:** 28,478 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Skills for Real Engineers. Straight from my .agents directory.
 
@@ -2372,7 +2386,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [obra/superpowers](https://github.com/obra/superpowers)
 
-**⭐ Stars:** 331,452 | **🍴 Forks:** 29,559 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 331,347 | **🍴 Forks:** 29,653 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An agentic skills framework and software development methodology designed to build effective and reliable AI agents.
 
@@ -2386,7 +2400,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
 
-**⭐ Stars:** 172,478 | **🍴 Forks:** 28,097 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 172,774 | **🍴 Forks:** 28,192 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A comprehensive AI agency framework featuring specialized agents designed for various tasks, from frontend development to community engagement.
 
@@ -2400,7 +2414,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [githubnext/monaspace](https://github.com/githubnext/monaspace)
 
-**⭐ Stars:** 19,869 | **🍴 Forks:** 326 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 19,905 | **🍴 Forks:** 326 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Monaspace is a unique superfamily of fonts designed specifically for coding, enhancing readability and aesthetics for developers.
 
@@ -2414,7 +2428,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [FFmpeg-Builds/FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds)
 
-**⭐ Stars:** 12,085 | **🍴 Forks:** 1,592 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 12,091 | **🍴 Forks:** 1,594 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A collection of pre-built FFmpeg binaries and build tools, facilitating easy access to FFmpeg across multiple platforms and architectures.
 
@@ -2428,7 +2442,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [justlovemaki/openclaw-china-docker](https://github.com/justlovemaki/openclaw-china-docker)
 
-**⭐ Stars:** 3,687 | **🍴 Forks:** 437 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 3,685 | **🍴 Forks:** 437 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** This repository provides a Docker version of OpenClaw tailored for the Chinese market, pre-configured with plugins for popular IM platforms like Feishu, DingTalk, QQ, and WeChat.
 
@@ -2444,7 +2458,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [ollama/ollama](https://github.com/ollama/ollama)
 
-**⭐ Stars:** 188,733 | **🍴 Forks:** 19,316 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 188,880 | **🍴 Forks:** 19,341 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
@@ -2458,7 +2472,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [fatedier/frp](https://github.com/fatedier/frp)
 
-**⭐ Stars:** 110,922 | **🍴 Forks:** 15,340 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 110,954 | **🍴 Forks:** 15,342 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
 
@@ -2472,7 +2486,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
 
-**⭐ Stars:** 59,828 | **🍴 Forks:** 9,185 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 59,903 | **🍴 Forks:** 9,190 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini 3.1 Pro, GPT 5.6 Series, Grok 4.5, Claude model through API
 
@@ -2486,7 +2500,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [multica-ai/multica](https://github.com/multica-ai/multica)
 
-**⭐ Stars:** 58,660 | **🍴 Forks:** 7,724 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 58,842 | **🍴 Forks:** 7,746 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An open-source platform for managed agents that transforms coding agents into collaborative teammates, enabling task assignment, progress tracking, and skill compounding.
 
@@ -2500,7 +2514,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Tencent/WeKnora](https://github.com/Tencent/WeKnora)
 
-**⭐ Stars:** 38,581 | **🍴 Forks:** 5,441 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 38,676 | **🍴 Forks:** 5,470 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** WeKnora is an LLM-powered framework designed for deep document understanding, semantic retrieval, and context-aware answers, leveraging the Retrieval-Augmented Generation (RAG) paradigm.
 
@@ -2514,7 +2528,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList)
 
-**⭐ Stars:** 25,944 | **🍴 Forks:** 2,515 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 25,967 | **🍴 Forks:** 2,514 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A new AList Fork to Anti Trust Crisis
 
@@ -2530,7 +2544,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [astral-sh/uv](https://github.com/astral-sh/uv)
 
-**⭐ Stars:** 92,814 | **🍴 Forks:** 4,011 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 92,903 | **🍴 Forks:** 4,018 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** An extremely fast Python package and project manager, written in Rust.
 
@@ -2544,7 +2558,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [tw93/Pake](https://github.com/tw93/Pake)
 
-**⭐ Stars:** 64,153 | **🍴 Forks:** 13,101 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 64,188 | **🍴 Forks:** 13,105 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🤱🏻 Turn any webpage into a desktop app with one command.
 
@@ -2558,7 +2572,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 
-**⭐ Stars:** 54,936 | **🍴 Forks:** 3,828 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 55,152 | **🍴 Forks:** 3,844 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A command-line interface (CLI) tool designed for browser automation, enabling AI agents to interact with web applications seamlessly.
 
@@ -2572,7 +2586,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [cjpais/Handy](https://github.com/cjpais/Handy)
 
-**⭐ Stars:** 41,028 | **🍴 Forks:** 3,866 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 41,197 | **🍴 Forks:** 3,876 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A free, open source, and extensible speech-to-text application that works completely offline.
 
@@ -2586,7 +2600,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [CapSoftware/Cap](https://github.com/CapSoftware/Cap)
 
-**⭐ Stars:** 25,844 | **🍴 Forks:** 2,478 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 25,879 | **🍴 Forks:** 2,480 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Open source Loom alternative. Beautiful, shareable screen recordings.
 
@@ -2600,7 +2614,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [funstory-ai/BabelDOC](https://github.com/funstory-ai/BabelDOC)
 
-**⭐ Stars:** 9,923 | **🍴 Forks:** 835 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 9,933 | **🍴 Forks:** 833 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** BabelDOC is a document translation tool designed to facilitate seamless language conversion for various document formats.
 
@@ -2616,7 +2630,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)
 
-**⭐ Stars:** 144,582 | **🍴 Forks:** 15,650 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 144,677 | **🍴 Forks:** 15,662 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
@@ -2630,7 +2644,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset)
 
-**⭐ Stars:** 24,256 | **🍴 Forks:** 3,117 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 24,285 | **🍴 Forks:** 3,123 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.
 
@@ -2644,7 +2658,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Chuyu-Team/Dism-Multi-language](https://github.com/Chuyu-Team/Dism-Multi-language)
 
-**⭐ Stars:** 20,873 | **🍴 Forks:** 1,243 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 20,879 | **🍴 Forks:** 1,243 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Dism++ Multi-language Support & BUG Report
 
@@ -2658,7 +2672,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Sjj1024/PakePlus](https://github.com/Sjj1024/PakePlus)
 
-**⭐ Stars:** 16,406 | **🍴 Forks:** 8,300 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 16,439 | **🍴 Forks:** 8,324 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/Vue/React等项目构建为轻量级(小于5M)多端桌面应用和手机应用仅需几分钟. https://ppofficial.netlify.app
 
@@ -2672,7 +2686,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Hisn00w/ASu-skills](https://github.com/Hisn00w/ASu-skills)
 
-**⭐ Stars:** 6,737 | **🍴 Forks:** 346 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 6,752 | **🍴 Forks:** 347 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 简历包装
 
@@ -2688,7 +2702,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)
 
-**⭐ Stars:** 77,337 | **🍴 Forks:** 8,258 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 77,335 | **🍴 Forks:** 8,259 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.
 
@@ -2702,7 +2716,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [microsoft/WSL](https://github.com/microsoft/WSL)
 
-**⭐ Stars:** 34,512 | **🍴 Forks:** 1,909 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 34,523 | **🍴 Forks:** 1,910 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Windows Subsystem for Linux
 
@@ -2716,7 +2730,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [hluk/CopyQ](https://github.com/hluk/CopyQ)
 
-**⭐ Stars:** 12,739 | **🍴 Forks:** 652 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 12,743 | **🍴 Forks:** 653 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Clipboard manager with advanced features
 
@@ -2730,7 +2744,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [allenk/GeminiWatermarkTool](https://github.com/allenk/GeminiWatermarkTool)
 
-**⭐ Stars:** 3,133 | **🍴 Forks:** 272 | **📅 Updated:** 2026-11-30
+**⭐ Stars:** 3,134 | **🍴 Forks:** 271 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A tool designed for maintaining watermarks on Gemini Nano and Pro devices, facilitating efficient management of watermark settings.
 
@@ -2746,7 +2760,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-**⭐ Stars:** 141,632 | **🍴 Forks:** 8,747 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 141,705 | **🍴 Forks:** 8,755 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
@@ -2760,7 +2774,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [ventoy/Ventoy](https://github.com/ventoy/Ventoy)
 
-**⭐ Stars:** 81,321 | **🍴 Forks:** 5,096 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 81,396 | **🍴 Forks:** 5,098 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** A new bootable USB solution.
 
@@ -2774,7 +2788,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [RamonUnch/AltSnap](https://github.com/RamonUnch/AltSnap)
 
-**⭐ Stars:** 5,447 | **🍴 Forks:** 185 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 5,448 | **🍴 Forks:** 185 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Maintained continuation of Stefan Sundin's AltDrag
 
@@ -2804,7 +2818,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)
 
-**⭐ Stars:** 209,775 | **🍴 Forks:** 4,715 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 209,904 | **🍴 Forks:** 4,716 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** FreeDomain offers users the ability to register and manage free domain names, making web presence accessible to everyone.
 
@@ -2818,7 +2832,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [tldr-pages/tldr](https://github.com/tldr-pages/tldr)
 
-**⭐ Stars:** 64,338 | **🍴 Forks:** 5,617 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 64,348 | **🍴 Forks:** 5,620 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Collaborative cheatsheets for console commands 📚.
 
@@ -2834,7 +2848,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [gkd-kit/gkd](https://github.com/gkd-kit/gkd)
 
-**⭐ Stars:** 45,718 | **🍴 Forks:** 2,168 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 45,758 | **🍴 Forks:** 2,170 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
 
@@ -2848,7 +2862,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [Tosencen/XMSLEEP](https://github.com/Tosencen/XMSLEEP)
 
-**⭐ Stars:** 1,442 | **🍴 Forks:** 79 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 1,446 | **🍴 Forks:** 79 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 一款白噪音应用送给你，祝您牛掰，有的是钱
 
@@ -2864,7 +2878,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo)
 
-**⭐ Stars:** 11,991 | **🍴 Forks:** 1,365 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 12,009 | **🍴 Forks:** 1,370 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆
 
@@ -2878,7 +2892,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [kknifer7/FreeBox](https://github.com/kknifer7/FreeBox)
 
-**⭐ Stars:** 2,169 | **🍴 Forks:** 210 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 2,172 | **🍴 Forks:** 210 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** TVBox电脑版/姊妹软件，致力于TVBox功能和生态的跨平台扩展
 
@@ -2894,7 +2908,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [zephyr4123/snug](https://github.com/zephyr4123/snug)
 
-**⭐ Stars:** 1,694 | **🍴 Forks:** 139 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 1,761 | **🍴 Forks:** 140 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 让远程 Mac 在任意设备上获得原生级体验。专为 UU远程 打造的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make UU Remote native on any device: a dedicated screen for every phone, tablet and computer, with native touch gestures and an App Library.
 
@@ -2910,7 +2924,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [easychen/opc-methodology](https://github.com/easychen/opc-methodology)
 
-**⭐ Stars:** 17,146 | **🍴 Forks:** 1,932 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 17,151 | **🍴 Forks:** 1,932 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 《一人企业方法论》第二版，也适合做其他副业（比如自媒体、电商、数字商品）的非技术人群。
 
@@ -2926,7 +2940,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)
 
-**⭐ Stars:** 80,492 | **🍴 Forks:** 8,805 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 80,512 | **🍴 Forks:** 8,808 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
 
@@ -2942,7 +2956,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [x-cmd/x-cmd](https://github.com/x-cmd/x-cmd)
 
-**⭐ Stars:** 4,774 | **🍴 Forks:** 175 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 4,774 | **🍴 Forks:** 174 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Shell Superpowers for AI Agents.
 
@@ -2958,7 +2972,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [jgm/pandoc](https://github.com/jgm/pandoc)
 
-**⭐ Stars:** 47,162 | **🍴 Forks:** 4,351 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 47,184 | **🍴 Forks:** 4,351 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Universal markup converter
 
@@ -2974,7 +2988,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [MadMaxChow/VLOOK](https://github.com/MadMaxChow/VLOOK)
 
-**⭐ Stars:** 2,626 | **🍴 Forks:** 155 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 2,625 | **🍴 Forks:** 155 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** VLOOK™ 是优雅好用的 Typora/Markdown 主题包和排版增强插件。  VLOOK™ is an elegant and practical THEME PACKAGE × TYPESETTING PLUS for Typora/Markdown
 
@@ -2990,7 +3004,7 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ### 📌 [penpot/penpot](https://github.com/penpot/penpot)
 
-**⭐ Stars:** 63,032 | **🍴 Forks:** 4,512 | **📅 Updated:** 2026-12-01
+**⭐ Stars:** 63,082 | **🍴 Forks:** 4,523 | **📅 Updated:** 2026-12-02
 
 **Brief Introduction:** Penpot: The open-source design platform for Product teams that need scalable collaboration.
 
@@ -3003,11 +3017,11 @@ git clone https://github.com/microsoft/generative-ai-for-beginners.git
 
 ## 📊 Statistics
 
-- **Total repositories:** 207
+- **Total repositories:** 208
 - **Languages:** 22
-- **Total stars:** 10,708,733
+- **Total stars:** 10,727,813
 - **Top language:** Python (83)
-- **Generated on:** 2026-12-01
+- **Generated on:** 2026-12-02
 - **AI Model:** OpenRouter (DeepSeek)
 ---
 
