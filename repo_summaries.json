@@ -169,9 +169,7 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    },
-    "summary": "AutoGPT provides a platform to create, deploy, and run AI agents via plain English prompts or visual builders, with both hosted and self‑hosted options.",
-    "full_name": "Significant-Gravitas/AutoGPT"
+    }
   },
   "heygen-com/hyperframes": {
     "Repository Name": "heygen-com/hyperframes",
@@ -3533,6 +3531,8 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "A standalone Windows utility that creates up to three high-refresh virtual displays via Parsec VDD and IddCx, managed through ParsecDisplay for streaming and headless use cases.",
+    "full_name": "nomi-san/parsec-vdd"
   }
 }
