@@ -1333,9 +1333,7 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    },
-    "summary": "A multi-platform self-media data crawler that extracts information from popular Chinese social media sites with minimal technical complexity.",
-    "full_name": "NanmiCoder/MediaCrawler"
+    }
   },
   "arcee-ai/mergekit": {
     "Repository Name": "arcee-ai/mergekit",
@@ -1827,9 +1825,7 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    },
-    "summary": "BilibiliSponsorBlock automatically removes sponsored video segments, enhancing viewing experience by skipping unwanted ads.",
-    "full_name": "hanydd/BilibiliSponsorBlock"
+    }
   },
   "umami-software/umami": {
     "Repository Name": "umami-software/umami",
