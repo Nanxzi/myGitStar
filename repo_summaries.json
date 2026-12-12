@@ -3530,5 +3530,20 @@
     },
     "summary": "A standalone Windows utility that creates up to three high-refresh virtual displays via Parsec VDD and IddCx, managed through ParsecDisplay for streaming and headless use cases.",
     "full_name": "nomi-san/parsec-vdd"
+  },
+  "rustdesk/rustdesk": {
+    "Repository Name": "rustdesk/rustdesk",
+    "Repository URL": "https://github.com/rustdesk/rustdesk",
+    "Brief Introduction": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+    "Innovations": "Written in Rust for performance and security, works out of the box with no configuration, gives users full data control, and supports self-hosting via custom rendezvous/relay servers as a TeamViewer alternative.",
+    "Basic Usage": "Download the prebuilt binary for your platform and run it directly with no configuration required, optionally connecting to the official rendezvous/relay server or self-hosting your own server for full control.",
+    "Summary": "RustDesk is an open-source, Rust-based remote desktop application offering zero-configuration use and self-hostable servers as a secure TeamViewer alternative with full user data control.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-12T14:33:08Z",
+      "description_hash": "5c83a9af9bf0913c",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
+    }
   }
 }
