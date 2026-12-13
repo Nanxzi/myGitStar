@@ -3544,6 +3544,8 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "RustDesk is an open-source, Rust-based remote desktop application offering zero-configuration use and self-hostable servers as a secure TeamViewer alternative with full user data control.",
+    "full_name": "rustdesk/rustdesk"
   }
 }
