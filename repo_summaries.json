@@ -3433,7 +3433,9 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "A Codex Skill transforming text into structured Gemini Omni Flash stickman video prompt packages with viral story frameworks and multiple visual styles for short-form platforms.",
+    "full_name": "kaomei/stickman-video-director"
   },
   "bobeff/open-source-games": {
     "Repository Name": "bobeff/open-source-games",
@@ -3547,5 +3549,20 @@
     },
     "summary": "RustDesk is an open-source, Rust-based remote desktop application offering zero-configuration use and self-hostable servers as a secure TeamViewer alternative with full user data control.",
     "full_name": "rustdesk/rustdesk"
+  },
+  "doorlessai/stickman-video-director": {
+    "Repository Name": "doorlessai/stickman-video-director",
+    "Repository URL": "https://github.com/doorlessai/stickman-video-director",
+    "Brief Introduction": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "Innovations": "Offers two parallel engines - model-based video generation and code-based asset animation - allowing AI agents to produce continuous or layered clips locally. Includes voiceover, captions, SFX, and zero subscription fees; stable characters and precise timing.",
+    "Basic Usage": "Provide your script and desired style to the AI agent; it generates scenes, creates captions and audio, writes animation code, and renders the final stickman video locally using either the model engine or code engine.",
+    "Summary": "A free, open-source tool that turns any script into animated stickman videos by letting an AI agent handle generation, captioning, audio, and local rendering through two automation paths.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-14T13:41:58Z",
+      "description_hash": "679b06e51c19d5f3",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
+    }
   }
 }
