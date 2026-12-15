@@ -3563,6 +3563,38 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
+    },
+    "summary": "A free, open-source tool that turns any script into animated stickman videos by letting an AI agent handle generation, captioning, audio, and local rendering through two automation paths.",
+    "full_name": "doorlessai/stickman-video-director"
+  },
+  "BilibiliSponsorBlock/plugin": {
+    "Repository Name": "BilibiliSponsorBlock/plugin",
+    "Repository URL": "https://github.com/BilibiliSponsorBlock/plugin",
+    "Brief Introduction": "我将如闪电般空降！",
+    "Innovations": "Chinese-adapted SponsorBlock port for Bilibili with crowdsourced segment skipping, original-database linkage for reuploaded videos, customizable skip-rule engine, shortcuts and contribution stats, and WebDAV backup of settings without uploading anonymous User ID.",
+    "Basic Usage": "Install from Chrome Web Store, Microsoft Edge Add-ons, or Firefox Add-ons, or manually load the unpacked extension from GitHub Release in developer mode; Safari users install the macOS app and enable the unsigned extension.",
+    "Summary": "BiliFlashDrop is a Bilibili browser extension ported from SponsorBlock that automatically skips sponsored segments, intros, outros and reminders using community annotations to jump directly to highlights.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-15T19:19:18Z",
+      "description_hash": "022c542573fa5537",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
+    }
+  },
+  "aria2/aria2": {
+    "Repository Name": "aria2/aria2",
+    "Repository URL": "https://github.com/aria2/aria2",
+    "Brief Introduction": "aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.",
+    "Innovations": "Lightweight cross-platform command-line utility; supports HTTP/HTTPS, FTP, SFTP, BitTorrent, Metalink; features include resume, speed control, multi-connection, proxy, and platform-specific optimizations.",
+    "Basic Usage": "Install the binary or build from source, then invoke aria2c from a terminal with options such as -i for input file, -o for output directory, and -c for continue. Configuration can be done via command-line flags or a configuration file.",
+    "Summary": "aria2 is a lightweight, cross-platform command-line tool that efficiently downloads files over multiple protocols and sources, with advanced features like resume, speed control, and multi-connection support.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-15T19:21:56Z",
+      "description_hash": "554c754a0462aabf",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
     }
   }
 }
