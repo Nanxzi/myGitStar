@@ -3580,7 +3580,9 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "BiliFlashDrop is a Bilibili browser extension ported from SponsorBlock that automatically skips sponsored segments, intros, outros and reminders using community annotations to jump directly to highlights.",
+    "full_name": "BilibiliSponsorBlock/plugin"
   },
   "aria2/aria2": {
     "Repository Name": "aria2/aria2",
@@ -3595,6 +3597,8 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "aria2 is a lightweight, cross-platform command-line tool that efficiently downloads files over multiple protocols and sources, with advanced features like resume, speed control, and multi-connection support.",
+    "full_name": "aria2/aria2"
   }
 }
