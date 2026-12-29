@@ -3262,7 +3262,9 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "OpenCut is a free, open‑source video editor being rebuilt in Rust to provide a plugin‑first, cross‑platform editing experience with AI and automation features.",
+    "full_name": "OpenCut-app/OpenCut"
   },
   "nilbuild/developer-roadmap": {
     "Repository Name": "nilbuild/developer-roadmap",
@@ -3600,5 +3602,20 @@
     },
     "summary": "aria2 is a lightweight, cross-platform command-line tool that efficiently downloads files over multiple protocols and sources, with advanced features like resume, speed control, and multi-connection support.",
     "full_name": "aria2/aria2"
+  },
+  "OpenCut-app/editor": {
+    "Repository Name": "OpenCut-app/editor",
+    "Repository URL": "https://github.com/OpenCut-app/editor",
+    "Brief Introduction": "The open-source CapCut alternative",
+    "Innovations": "New Editor API, first-class third-party plugins via plugin-first architecture, unified Rust core for desktop/mobile/browser, MCP server for AI agents, headless automation mode, and an integrated scripting tab.",
+    "Basic Usage": "Install proto tools, then from the repository root run moon run web:dev to start the web interface on localhost:5173; analogous commands launch API and desktop apps.",
+    "Summary": "OpenCut-app/editor offers a free, open-source video editor rivaling CapCut, built on Rust with plugins, multi-platform support, AI capabilities, and automated modes.",
+    "__meta__": {
+      "last_summarized_at": "2026-12-29T06:52:12Z",
+      "description_hash": "5be5ecee199d2023",
+      "summary_model": "openrouter/free",
+      "summary_source": "ai",
+      "summary_attempts": 1
+    }
   }
 }
