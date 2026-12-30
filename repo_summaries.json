@@ -3616,6 +3616,8 @@
       "summary_model": "openrouter/free",
       "summary_source": "ai",
       "summary_attempts": 1
-    }
+    },
+    "summary": "OpenCut-app/editor offers a free, open-source video editor rivaling CapCut, built on Rust with plugins, multi-platform support, AI capabilities, and automated modes.",
+    "full_name": "OpenCut-app/editor"
   }
 }
